@@ -1,6 +1,10 @@
 # Inventory & Order Management API
 
-FastAPI service with PostgreSQL for managing inventory, orders, and stock analytics. Built with transactional safety, containerized, and tested.
+🔗 **Live Console:** https://inventory-api-l0v8.onrender.com/  
+📘 **Swagger UI:** https://inventory-api-l0v8.onrender.com/docs  
+❤️ **Health:** https://inventory-api-l0v8.onrender.com/health
+
+> Free tier note: first request after inactivity may take ~50 seconds to wake.
 
 ## Architecture
 
@@ -46,11 +50,11 @@ Invalid transitions return `400`.
 ```bash
 docker-compose up --build
 
-<img width="1840" height="901" alt="image" src="https://github.com/user-attachments/assets/2bd9e4a4-0b4a-44b9-a3bb-dedbaef52f78" />
-<img width="1776" height="216" alt="image" src="https://github.com/user-attachments/assets/12c20ac1-a776-443c-b2d2-9571c0cdfad7" />
 
-SWAGGER UI
-<img width="1865" height="800" alt="image" src="https://github.com/user-attachments/assets/338c3f16-6829-459f-850e-3c8642d58658" />
-<img width="1873" height="577" alt="image" src="https://github.com/user-attachments/assets/ce01c0dc-43ec-4121-a08e-2ae3f3c6133a" />
+## Screenshots
 
+<img width="1902" height="911" alt="Operations Console" src="https://github.com/user-attachments/assets/53042abe-1da5-424d-ae84-73f17a527618" />
 
+<img width="1886" height="910" alt="Product Inventory" src="https://github.com/user-attachments/assets/a10f383c-d172-41e5-876a-5e49614931aa" />
+
+<img width="1890" height="907" alt="State Transitions" src="https://github.com/user-attachments/assets/e628a144-c0ae-4290-9a59-92a4a709889c" />
