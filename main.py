@@ -13,6 +13,7 @@ from schemas import (
     ProductCreate, ProductOut, OrderCreate, OrderOut, StatusUpdate
 )
 
+# Create tables on startup (safe if they already exist)
 Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
@@ -199,6 +200,7 @@ def root():
         <p>→ <a href="/docs">/docs</a> (Swagger UI)</p>
         <p>→ <a href="/redoc">/redoc</a> (ReDoc)</p>
         <p>→ <a href="/health">/health</a></p>
+        <p>→ <a href="/products">/products</a></p>
         <p>→ <a href="/analytics/stock-alerts">/analytics/stock-alerts</a></p>
         <p>→ <a href="/stream/stock-alerts">/stream/stock-alerts</a> (SSE)</p>
       </body>
