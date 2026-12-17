@@ -49,12 +49,8 @@ Invalid transitions return `400`.
 
 ```bash
 docker-compose up --build
+```
 
+### Screenshots
 
-## Screenshots
-
-<img width="1902" height="911" alt="Operations Console" src="https://github.com/user-attachments/assets/53042abe-1da5-424d-ae84-73f17a527618" />
-
-<img width="1886" height="910" alt="Product Inventory" src="https://github.com/user-attachments/assets/a10f383c-d172-41e5-876a-5e49614931aa" />
-
-<img width="1890" height="907" alt="State Transitions" src="https://github.com/user-attachments/assets/e628a144-c0ae-4290-9a59-92a4a709889c" />
+![Operations Console]<img width="1855" height="892" alt="image" src="https://github.com/user-attachments/assets/4971c97e-8d5a-4550-ab13-3ec40e9d1913" />
