@@ -46,4 +46,7 @@ Invalid transitions return `400`.
 ```bash
 docker-compose up --build
 
+<img width="1840" height="901" alt="image" src="https://github.com/user-attachments/assets/2bd9e4a4-0b4a-44b9-a3bb-dedbaef52f78" />
+<img width="1776" height="216" alt="image" src="https://github.com/user-attachments/assets/12c20ac1-a776-443c-b2d2-9571c0cdfad7" />
+
 
