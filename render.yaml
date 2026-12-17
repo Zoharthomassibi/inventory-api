@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: inventory-api
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python seed.py
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: API_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: inventory-db
+          property: connectionString
+
+databases:
+  - name: inventory-db
+    plan: free
+    databaseName: inventory
+    user: inventory
