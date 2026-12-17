@@ -49,4 +49,8 @@ docker-compose up --build
 <img width="1840" height="901" alt="image" src="https://github.com/user-attachments/assets/2bd9e4a4-0b4a-44b9-a3bb-dedbaef52f78" />
 <img width="1776" height="216" alt="image" src="https://github.com/user-attachments/assets/12c20ac1-a776-443c-b2d2-9571c0cdfad7" />
 
+SWAGGER UI
+<img width="1865" height="800" alt="image" src="https://github.com/user-attachments/assets/338c3f16-6829-459f-850e-3c8642d58658" />
+<img width="1873" height="577" alt="image" src="https://github.com/user-attachments/assets/ce01c0dc-43ec-4121-a08e-2ae3f3c6133a" />
+
 
